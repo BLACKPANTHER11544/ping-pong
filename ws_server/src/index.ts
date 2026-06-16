@@ -6,7 +6,7 @@ const wss = new WebSocketServer({port : 8080});
 wss.on("connection", function(socket){
     console.log("user connected"); 
     socket.on("message", function(e){
-        if(e.toString()==="radom"){
+        if(e.toString()==="random"){
             setInterval(()=>{
                 socket.send(Math.random())
             },200)
